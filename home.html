@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VEYRA - Your AI Government Assistant</title>
+
+    <link rel="stylesheet" href="home.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- Main Container -->
+    <div class="app-container">
+
+        <!-- Navbar -->
+        <nav class="navbar">
+
+            <div class="logo">
+                <div class="logo-icon">V</div>
+
+                <div class="logo-text">
+                    <h2>VEYRA</h2>
+                    <span data-i18n="brand_subtitle">AI CIVIC ASSISTANT</span>
+                </div>
+            </div>
+
+            <div class="nav-links">
+                <a href="home.html" class="active" data-i18n="home">Home</a>
+
+                <a href="../application-history/history.html"
+                   data-i18n="my_applications">
+                   My Applications
+                </a>
+
+                <a href="../recheck/recheck.html"
+                   data-i18n="recheck">
+                   Recheck
+                </a>
+            </div>
+
+            <button class="language-button" id="languageBtn">
+                🌐 English
+            </button>
+
+        </nav>
+
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span data-i18n="hero_badge">
+                        YOUR PERSONAL AI ASSISTANT
+                    </span>
+                </div>
+
+                <h1>
+                    <span data-i18n="hero_title">
+                        Government services,
+                    </span>
+
+                    <span data-i18n="hero_title_highlight">
+                        made simple.
+                    </span>
+                </h1>
+
+                <p class="hero-description"
+                   data-i18n="hero_description">
+                    Speak naturally. Get guidance.
+                    Complete your applications with confidence.
+                </p>
+
+
+                <!-- AI Voice Card -->
+                <div class="voice-card">
+
+                    <div class="voice-animation" id="voiceAnimation">
+
+                        <div class="voice-ring ring-one"></div>
+                        <div class="voice-ring ring-two"></div>
+                        <div class="voice-ring ring-three"></div>
+
+                        <button class="mic-button" id="micButton">
+                            <span class="mic-icon">🎙️</span>
+                        </button>
+
+                    </div>
+
+                    <h3 id="voiceTitle" data-i18n="voice_title">
+                        How can I help you today?
+                    </h3>
+
+                    <p id="voiceDescription"
+                       data-i18n="voice_description">
+                        Tap the microphone and speak in your language.
+                    </p>
+
+                    <button class="start-speaking-button"
+                            id="startSpeaking"
+                            data-i18n="start_speaking">
+                        Start Speaking
+                    </button>
+
+                    <div class="voice-divider">
+                        <span data-i18n="or_type">
+                            OR TYPE YOUR REQUEST
+                        </span>
+                    </div>
+
+                    <div class="input-container">
+
+                        <input
+                            type="text"
+                            id="userInput"
+                            placeholder="What government service do you need?"
+                            data-i18n-placeholder="request_placeholder"
+                        >
+
+                        <button id="sendButton"
+                                aria-label="Send request">
+                            ➜
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Popular Services -->
+        <section class="services-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="section-label"
+                       data-i18n="section_get_started">
+                        GET STARTED
+                    </p>
+
+                    <h2 data-i18n="popular_services">
+                        Popular Services
+                    </h2>
+                </div>
+
+                <a href="../service-discovery/service.html"
+                   class="view-all"
+                   data-i18n="explore_all">
+                    Explore all →
+                </a>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <div class="service-card"
+                     data-service="Income Certificate">
+
+                    <div class="service-icon blue">
+                        📄
+                    </div>
+
+                    <h3 data-i18n="income_certificate">
+                        Income Certificate
+                    </h3>
+
+                    <p data-i18n="income_description">
+                        Apply for your income certificate
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+
+                </div>
+
+
+                <div class="service-card"
+                     data-service="Caste Certificate">
+
+                    <div class="service-icon purple">
+                        🏛️
+                    </div>
+
+                    <h3 data-i18n="caste_certificate">
+                        Caste Certificate
+                    </h3>
+
+                    <p data-i18n="caste_description">
+                        Get guidance for caste certification
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+
+                </div>
+
+
+                <div class="service-card"
+                     data-service="Domicile Certificate">
+
+                    <div class="service-icon cyan">
+                        🏠
+                    </div>
+
+                    <h3 data-i18n="domicile_certificate">
+                        Domicile Certificate
+                    </h3>
+
+                    <p data-i18n="domicile_description">
+                        Understand your domicile application
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+
+                </div>
+
+
+                <div class="service-card"
+                     data-service="Scholarship">
+
+                    <div class="service-icon green">
+                        🎓
+                    </div>
+
+                    <h3 data-i18n="scholarships">
+                        Scholarships
+                    </h3>
+
+                    <p data-i18n="scholarship_description">
+                        Find scholarship application guidance
+                    </p>
+
+                    <span class="card-arrow">↗</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features -->
+        <section class="features-section">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">💬</div>
+
+                <div>
+                    <h3 data-i18n="feature_language_title">
+                        Speak Your Language
+                    </h3>
+
+                    <p data-i18n="feature_language_description">
+                        Get help in your preferred language.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📋</div>
+
+                <div>
+                    <h3 data-i18n="feature_guided_title">
+                        Guided Applications
+                    </h3>
+
+                    <p data-i18n="feature_guided_description">
+                        Fill forms step-by-step with AI guidance.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🔍</div>
+
+                <div>
+                    <h3 data-i18n="feature_recheck_title">
+                        Smart Recheck
+                    </h3>
+
+                    <p data-i18n="feature_recheck_description">
+                        Check mistakes before completing your application.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <div class="footer-logo">
+                VEYRA
+            </div>
+
+            <p data-i18n="footer_tagline">
+                Your voice. Your way forward.
+            </p>
+
+            <p class="footer-note"
+               data-i18n="footer_description">
+                AI assistance for easier access to government services.
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="home.js"></script>
+
+</body>
+</html>

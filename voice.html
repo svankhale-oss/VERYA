@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEYRA | Voice Assistant</title>
+    <link rel="stylesheet" href="voice.css">
+</head>
+<body>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="container">
+
+        <header class="header">
+            <a href="../home/home.html" class="logo">
+                <span class="logo-icon">V</span>
+                VEYRA
+            </a>
+
+            <span class="step">STEP 02 / 08</span>
+        </header>
+
+        <section class="main-content">
+
+            <div class="badge">
+                <span class="dot"></span>
+                VOICE ASSISTANT
+            </div>
+
+            <h1>
+                Tell me what<br>
+                <span class="gradient">you need.</span>
+            </h1>
+
+            <p class="subtitle" id="subtitle">
+                Speak naturally. I'm here to help you<br>
+                find the government service you need.
+            </p>
+
+            <!-- Microphone -->
+            <div class="voice-area">
+
+                <button id="micButton" class="mic-button" aria-label="Start voice input">
+                    <div class="mic-inner">
+                        <span class="mic-icon">🎙</span>
+                    </div>
+                </button>
+
+                <div class="mic-status" id="micStatus">
+                    Tap the microphone to speak
+                </div>
+
+                <div class="wave-container" id="waveContainer">
+                    <div class="wave wave1"></div>
+                    <div class="wave wave2"></div>
+                    <div class="wave wave3"></div>
+                    <div class="wave wave4"></div>
+                    <div class="wave wave5"></div>
+                    <div class="wave wave6"></div>
+                    <div class="wave wave7"></div>
+                </div>
+
+            </div>
+
+            <!-- Recognized text -->
+            <div class="transcript-box">
+
+                <div class="transcript-header">
+                    <span>YOUR REQUEST</span>
+                    <span class="live-indicator" id="liveIndicator"></span>
+                </div>
+
+                <textarea
+                    id="transcript"
+                    placeholder="Your spoken words will appear here... or type your request"
+                    rows="3"
+                ></textarea>
+
+                <button id="clearButton" class="clear-button">
+                    Clear text
+                </button>
+
+            </div>
+
+            <!-- Examples -->
+            <div class="examples">
+                <p>TRY SAYING</p>
+
+                <div class="example-chips">
+                    <button class="example-chip">
+                        मला उत्पन्न प्रमाणपत्र हवे आहे
+                    </button>
+
+                    <button class="example-chip">
+                        मला सरकारी योजना शोधायच्या आहेत
+                    </button>
+
+                    <button class="example-chip">
+                        I want to apply for a caste certificate
+                    </button>
+                </div>
+            </div>
+
+            <button id="continueButton" class="continue-button" disabled>
+                Find Services
+                <span>→</span>
+            </button>
+
+            <p class="privacy">
+                🔒 Your request is used to guide your application.
+            </p>
+
+        </section>
+
+        <footer class="footer">
+            <span>VEYRA</span>
+            <span>Your voice. Your way forward.</span>
+        </footer>
+
+    </main>
+
+    <script src="voice.js"></script>
+</body>
+</html>

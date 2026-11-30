@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEYRA | Choose Language</title>
+    <link rel="stylesheet" href="language.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="language-container">
+
+        <header class="top-header">
+            <a href="../home/home.html" class="logo">
+                <span class="logo-icon">V</span>
+                <span>VEYRA</span>
+            </a>
+
+            <span class="step-indicator">STEP 01 / 08</span>
+        </header>
+
+        <section class="language-content">
+
+            <div class="welcome-badge">
+                <span class="badge-dot"></span>
+                PERSONALIZE YOUR EXPERIENCE
+            </div>
+
+            <h1>
+                Choose your<br>
+                <span class="gradient-text">language.</span>
+            </h1>
+
+            <p class="subtitle">
+                Speak comfortably. Understand clearly.<br>
+                VEYRA will guide you in your preferred language.
+            </p>
+
+            <div class="language-grid">
+
+                <button class="language-card" data-language="Marathi" data-code="mr">
+                    <div class="language-top">
+                        <span class="language-symbol">अ</span>
+                        <span class="selection-check">✓</span>
+                    </div>
+
+                    <h2>मराठी</h2>
+                    <p>Marathi</p>
+                    <span class="language-description">माझी भाषा</span>
+                </button>
+
+                <button class="language-card" data-language="Hindi" data-code="hi">
+                    <div class="language-top">
+                        <span class="language-symbol">अ</span>
+                        <span class="selection-check">✓</span>
+                    </div>
+
+                    <h2>हिन्दी</h2>
+                    <p>Hindi</p>
+                    <span class="language-description">मेरी भाषा</span>
+                </button>
+
+                <button class="language-card" data-language="English" data-code="en">
+                    <div class="language-top">
+                        <span class="language-symbol">A</span>
+                        <span class="selection-check">✓</span>
+                    </div>
+
+                    <h2>English</h2>
+                    <p>English</p>
+                    <span class="language-description">My language</span>
+                </button>
+
+            </div>
+
+            <div class="selection-message" id="selectionMessage">
+                Select a language to continue
+            </div>
+
+            <button class="continue-button" id="continueButton" disabled>
+                <span>Continue</span>
+                <span class="arrow">→</span>
+            </button>
+
+            <p class="privacy-note">
+                <span>🔒</span>
+                Your language preference is saved on this device.
+            </p>
+
+        </section>
+
+        <footer class="page-footer">
+            <span>VEYRA</span>
+            <span>Your voice. Your way forward.</span>
+        </footer>
+
+    </main>
+
+    <script src="language.js"></script>
+</body>
+</html>
